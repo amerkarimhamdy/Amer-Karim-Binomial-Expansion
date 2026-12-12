@@ -6,8 +6,8 @@ the full expansion of (ax + b)^n, and any single term of it. Everything the page
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Binomial-Counting/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Binomial-Counting
+- Live page: https://amerkarimhamdy.github.io/Amer-Karim-Binomial-Expansion/
+- Source: https://github.com/amerkarimhamdy/Amer-Karim-Binomial-Expansion
 
 ## Use
 
