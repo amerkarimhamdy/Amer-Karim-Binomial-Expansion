@@ -1,5 +1,8 @@
 # Amer Karim - Binomial Expansion and Counting
 
+The page is Arabic throughout: heading, labels, hints, the result rows and every refusal message.
+The algebra and the symbols stay Latin, inside left-to-right spans.
+
 The Thanawiya binomial theorem as a working page: exact nCr, nPr and factorials with big integers,
 the full expansion of (ax + b)^n, and any single term of it. Everything the page shows comes from
 `lib.js`, the same file the test suite runs.

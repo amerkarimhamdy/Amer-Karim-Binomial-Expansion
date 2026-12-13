@@ -31,9 +31,9 @@
   function powBig(base, e) { return BigInt(base) ** BigInt(e); }
   // term k (0-based) of (a x + b)^n : coefficient of x^(n-k)
   function term(a, b, n, k) {
-    if (!wholeNum(n) || n > 200) return { ok: false, reason: 'n must be a whole number from 0 to 200.' };
-    if (!wholeNum(k) || k > n) return { ok: false, reason: 'k must be a whole number from 0 to n.' };
-    if (typeof a !== 'number' || typeof b !== 'number' || !isFinite(a) || !isFinite(b)) return { ok: false, reason: 'a and b must be numbers.' };
+    if (!wholeNum(n) || n > 200) return { ok: false, reason: 'n يجب أن يكون عددًا صحيحًا من 0 إلى 200.' };
+    if (!wholeNum(k) || k > n) return { ok: false, reason: 'k يجب أن يكون عددًا صحيحًا من 0 إلى n.' };
+    if (typeof a !== 'number' || typeof b !== 'number' || !isFinite(a) || !isFinite(b)) return { ok: false, reason: 'a و b يجب أن تكونا رقمين.' };
     var c = nCr(n, k), power = n - k, text, num;
     if (useBig(a, b)) {
       var v = c * powBig(a, n - k) * powBig(b, k);
@@ -45,7 +45,7 @@
     return { ok: true, k: k, coefficient: text, value: num, power: power, nCr: c.toString() };
   }
   function expand(a, b, n) {
-    if (!wholeNum(n) || n > 40) return { ok: false, reason: 'n must be a whole number from 0 to 40 for a full expansion.' };
+    if (!wholeNum(n) || n > 40) return { ok: false, reason: 'n يجب أن يكون عددًا صحيحًا من 0 إلى 40 لفك كامل.' };
     var terms = [];
     for (var k = 0; k <= n; k++) { var t = term(a, b, n, k); if (!t.ok) return t; terms.push(t); }
     return { ok: true, terms: terms, sumOfCoefficients: terms.reduce(function (s, t) { return s + t.value; }, 0) };
