@@ -24,7 +24,8 @@ jobs:
       - name: The page still loads that library and shows the three calculators
         run: |
           grep -q 'src="lib.js"' index.html
-          grep -q 'Binomial Expansion and Counting' index.html
+          grep -q 'فك ذات الحدين والعد' index.html
+          grep -qE 'Amer Karim|عامر كريم' index.html
           grep -q 'btnPerm' index.html
           grep -q 'btnExpand' index.html
           grep -q 'btnTerm' index.html
